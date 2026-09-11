@@ -1,7 +1,7 @@
 Package: fable.bayesRecon
-Date: 2026-08-20
+Date: 2026-09-11
 Title: Bayesian Reconciliation in the 'fable' Framework
-Version: 0.2.0
+Version: 0.2.1
 Authors@R: 
     c(person(given = "Dario",
              family = "Azzimonti",
@@ -42,14 +42,15 @@ BugReports: https://github.com/dazzimonti/fable.bayesRecon/issues
 Encoding: UTF-8
 Imports: stats, bayesRecon, fabletools (>= 0.7.0), purrr, vctrs,
         distributional, dplyr, tsibble, rlang
-Suggests: testthat (>= 3.0.0), cli, fable, fable.intermittent, ggtime,
-        tsibbledata, tibble, ggplot2, scales, tidyr, knitr, rmarkdown
+Suggests: testthat (>= 3.0.0), cli, fable, fable.intermittent (>=
+        0.3.0), ggtime, tsibbledata, tibble, ggplot2, scales, tidyr,
+        knitr, rmarkdown
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 Depends: R (>= 4.1)
 Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-08-20 10:39:46 UTC; dario.azzimonti
+Packaged: 2026-09-11 15:27:05 UTC; dario.azzimonti
 Author: Dario Azzimonti [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0001-5080-3061>),
   Stefano Damato [aut] (ORCID: <https://orcid.org/0009-0001-0225-3736>),
@@ -58,4 +59,4 @@ Author: Dario Azzimonti [aut, cre, cph] (ORCID:
   Giorgio Corani [aut] (ORCID: <https://orcid.org/0000-0002-1541-8384>)
 Maintainer: Dario Azzimonti <dario.azzimonti@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-08-21 08:20:26 UTC
+Date/Publication: 2026-09-11 16:40:02 UTC
